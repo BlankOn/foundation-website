@@ -140,9 +140,17 @@ const translations = {
           {
             name: 'Pelokalan',
             description:
-              'Platform yang terintegrasi dengan GNOME Damned Lies dan repositori GitHub untuk mendukung serta mempermudah kerja penerjemahan proyek open source.',
+              'Platform yang terintegrasi dengan GNOME Damned Lies dan repositori GitHub untuk mendukung serta mempermudah kerja penerjemahan proyek open source, agar teknologi menjadi lebih inklusif dan dapat dinikmati siapa pun dalam bahasanya sendiri.',
             cta: 'Kunjungi Pelokalan',
             url: 'https://pelokalan.blankon.id',
+            badge: 'Inkubasi',
+          },
+          {
+            name: 'Wikancil',
+            description:
+              'Ensiklopedia untuk anak yang menuliskan ulang artikel Wikipedia dengan kalimat yang mudah dibaca, dilengkapi tingkat baca agar anak dapat menjelajahi berbagai topik sesuai kemampuannya.',
+            cta: 'Kunjungi Wikancil',
+            url: 'https://wikancil.blankon.id',
             badge: 'Inkubasi',
           },
           {
@@ -345,9 +353,17 @@ const translations = {
           {
             name: 'Pelokalan',
             description:
-              'A platform that integrates with GNOME Damned Lies and GitHub repositories to support and ease translation work for open source projects.',
+              'A platform that integrates with GNOME Damned Lies and GitHub repositories to support and ease translation work for open source projects, so that technology becomes more inclusive and anyone can use it in their own language.',
             cta: 'Visit Pelokalan',
             url: 'https://pelokalan.blankon.id',
+            badge: 'Incubation',
+          },
+          {
+            name: 'Wikancil',
+            description:
+              'An encyclopedia for children that rewrites Wikipedia articles in sentences that are easy to read, with reading levels so children can explore topics at their own pace.',
+            cta: 'Visit Wikancil',
+            url: 'https://wikancil.blankon.id',
             badge: 'Incubation',
           },
           {

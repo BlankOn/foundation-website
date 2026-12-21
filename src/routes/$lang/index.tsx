@@ -9,19 +9,25 @@ import { Newsletter } from '@/components/newsletter'
 import blankOnLinuxPreview from '../../../content/assets/blankon-linux.png'
 import wartaBlankOnPreview from '../../../content/assets/retas.png'
 import pelokalanPreview from '../../../content/assets/pelokalan.png'
+import wikancilPreview from '../../../content/assets/wikancil.webp'
 import lokakaryaPreview from '../../../content/assets/lokakarya.jpeg'
 import blanKonfPreview from '../../../content/assets/blankonf.jpeg'
 
 const productPreviewImages: Record<string, string> = {
   'BlankOn Linux': blankOnLinuxPreview,
   Pelokalan: pelokalanPreview,
+  Wikancil: wikancilPreview,
   'Warta BlankOn': wartaBlankOnPreview,
   Lokakarya: lokakaryaPreview,
   BlanKonf: blanKonfPreview,
 }
 
-// Tall screenshots keep their top edge (the app toolbar) in the 16:9 crop.
-const productPreviewTopAligned = new Set(['Pelokalan'])
+// Screenshots that are not 16:9 keep a chosen edge in the card's crop:
+// tall ones keep the app toolbar, wide ones keep the branding on the left.
+const productPreviewAlign: Record<string, string> = {
+  Pelokalan: 'object-top',
+  Wikancil: 'object-left',
+}
 
 export const Route = createFileRoute('/$lang/')({
   component: Home,
@@ -322,7 +328,7 @@ function HeroProducts({
                   <img
                     src={productPreviewImages[item.name]}
                     alt={item.name}
-                    className={`h-full w-full object-cover transition-transform group-hover:scale-105 ${productPreviewTopAligned.has(item.name) ? 'object-top' : ''}`}
+                    className={`h-full w-full object-cover transition-transform group-hover:scale-105 ${productPreviewAlign[item.name] ?? ''}`}
                   />
                 </div>
                 <div className="p-8">
